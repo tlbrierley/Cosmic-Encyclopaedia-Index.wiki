@@ -1,5 +1,4 @@
-Welcome to the Cosmic-Encyclopaedia-Index wiki!
-
+Thank you for purchasing a copy of "Index of General History - 2505".
 A
 
 [[Dr. Antoinette DesMarques]]
